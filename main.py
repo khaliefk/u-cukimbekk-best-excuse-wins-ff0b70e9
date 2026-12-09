@@ -1,0 +1,19 @@
+import os
+
+ENTRY = "My sticky note said 'due Friday,' then it fell behind my desk and took Friday with it."
+
+
+def main():
+    out_dir = os.environ.get("OUTPUT_DIR", "/output")
+    try:
+        os.makedirs(out_dir, exist_ok=True)
+        path = os.path.join(out_dir, "entry.txt")
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(ENTRY + "\n")
+    except OSError:
+        with open("entry.txt", "w", encoding="utf-8") as f:
+            f.write(ENTRY + "\n")
+
+
+if __name__ == "__main__":
+    main()
