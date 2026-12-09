@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "My sticky note said 'due Friday,' then it fell behind my desk and took Friday with it."
+ENTRY = "My sticky note said 'due today,' fell behind my desk and took today hostage, and my arm is still stuck down there negotiating."
 
 
 def main():

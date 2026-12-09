@@ -3,9 +3,9 @@
 [![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/khaliefk/u-cukimbekk-best-excuse-wins-ff0b70e9/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
 [![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/khaliefk/u-cukimbekk-best-excuse-wins-ff0b70e9/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
 
-This entry for the [Best Excuse Wins bounty](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9) is a single-sentence excuse for missing a deadline: a sticky note falls behind the desk and takes the due day with it.
+This entry for the [Best Excuse Wins bounty](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9) is a single-sentence excuse for missing a deadline: a sticky note falls behind the desk, takes today hostage, and leaves the speaker's arm stuck down there negotiating.
 
-> My sticky note said 'due Friday,' then it fell behind my desk and took Friday with it.
+> My sticky note said 'due today,' fell behind my desk and took today hostage, and my arm is still stuck down there negotiating.
 
 ## Run
 
